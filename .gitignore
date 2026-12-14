@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+/bin/
+/results/
+/data/generated/
+*.log
+*.jtl
+!/jmeter/results/*.jtl
+__pycache__/

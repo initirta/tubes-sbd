@@ -1,0 +1,142 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797224101869,167,Login,200,OK,"User workload: login, search, report, submit 1-1",text,true,,434,231,3,3,http://127.0.0.1:8080/api/login,166,0,48
+1797224105377,112,Login,200,OK,"User workload: login, search, report, submit 1-2",text,true,,434,231,4,4,http://127.0.0.1:8080/api/login,110,0,1
+1797224108124,108,Login,200,OK,"User workload: login, search, report, submit 1-3",text,true,,434,231,5,5,http://127.0.0.1:8080/api/login,107,0,1
+1797224108160,1836,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4611,241,5,5,http://127.0.0.1:8080/api/krs?q=Eka+Ramadhan&page=70&limit=25,1832,0,5
+1797224111035,107,Login,200,OK,"User workload: login, search, report, submit 1-4",text,true,,434,231,6,6,http://127.0.0.1:8080/api/login,106,0,1
+1797224113832,59,Login,200,OK,"User workload: login, search, report, submit 1-5",text,true,,434,231,7,7,http://127.0.0.1:8080/api/login,58,0,1
+1797224112286,1945,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4621,242,7,7,http://127.0.0.1:8080/api/krs?q=Alya+Setiawan&page=75&limit=25,1944,0,1
+1797224113129,2081,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4599,242,7,7,http://127.0.0.1:8080/api/krs?q=Wahyu+Lestari&page=97&limit=25,2080,0,4
+1797224116321,56,Login,200,OK,"User workload: login, search, report, submit 1-6",text,true,,434,231,7,7,http://127.0.0.1:8080/api/login,55,0,0
+1797224115966,1099,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4646,242,8,8,http://127.0.0.1:8080/api/krs?q=Nadia+Permata&page=40&limit=25,1098,0,2
+1797224118119,55,Login,200,OK,"User workload: login, search, report, submit 1-7",text,true,,434,231,8,8,http://127.0.0.1:8080/api/login,55,0,1
+1797224117356,1880,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4609,242,8,8,http://127.0.0.1:8080/api/krs?q=Salsa+Nugraha&page=84&limit=25,1880,0,2
+1797224120066,20,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-2",text,true,,300,362,9,9,http://127.0.0.1:8080/api/krs/submit,20,0,1
+1797224120734,1138,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4631,242,9,9,http://127.0.0.1:8080/api/krs?q=Wahyu+Saputra&page=58&limit=25,1138,0,1
+1797224121297,1636,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4633,242,10,10,http://127.0.0.1:8080/api/krs?q=Raka+Ramadhan&page=50&limit=25,1636,0,1
+1797224121715,1559,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,2771,217,10,10,http://127.0.0.1:8080/api/reports/krs,1559,0,1
+1797224123383,56,Login,200,OK,"User workload: login, search, report, submit 1-8",text,true,,434,231,10,10,http://127.0.0.1:8080/api/login,56,0,1
+1797224122015,1432,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,2771,217,10,10,http://127.0.0.1:8080/api/reports/krs,1432,0,3
+1797224124202,444,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4586,242,10,10,http://127.0.0.1:8080/api/krs?q=Bagas+Lestari&page=39&limit=25,444,0,1
+1797224124675,1479,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4577,240,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Lestari&page=52&limit=25,1479,0,2
+1797224126865,728,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4651,242,10,10,http://127.0.0.1:8080/api/krs?q=Laras+Nugraha&page=27&limit=25,727,0,1
+1797224127556,56,Login,200,OK,"User workload: login, search, report, submit 1-10",text,true,,434,231,10,10,http://127.0.0.1:8080/api/login,56,0,2
+1797224128166,54,Login,200,OK,"User workload: login, search, report, submit 1-9",text,true,,434,231,10,10,http://127.0.0.1:8080/api/login,54,0,1
+1797224128426,1337,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4670,243,10,10,http://127.0.0.1:8080/api/krs?q=Jihan+Ramadhan&page=43&limit=25,1337,0,5
+1797224128230,2308,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4521,239,10,10,http://127.0.0.1:8080/api/krs?q=Made+Putri&page=78&limit=25,2307,0,1
+1797224128397,2875,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4588,242,10,10,http://127.0.0.1:8080/api/krs?q=Citra+Lestari&page=95&limit=25,2875,0,1
+1797224129771,2483,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4579,242,10,10,http://127.0.0.1:8080/api/krs?q=Citra+Hidayat&page=81&limit=25,2482,0,1
+1797224130598,2115,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4598,240,10,10,http://127.0.0.1:8080/api/krs?q=Salsa+Putri&page=76&limit=25,2114,0,1
+1797224132057,860,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4639,241,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Wijaya&page=37&limit=25,860,0,1
+1797224131579,1664,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,2771,217,10,10,http://127.0.0.1:8080/api/reports/krs,1663,0,3
+1797224133810,11,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-2",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,11,0,3
+1797224132879,2179,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4561,241,10,10,http://127.0.0.1:8080/api/krs?q=Nadia+Kusuma&page=75&limit=25,2179,0,1
+1797224134406,1661,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4583,239,10,10,http://127.0.0.1:8080/api/krs?q=Alya+Utami&page=64&limit=25,1661,0,1
+1797224135698,1056,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4519,239,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Kusuma&page=54&limit=25,1056,0,3
+1797224136870,839,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4556,240,10,10,http://127.0.0.1:8080/api/krs?q=Hana+Wijaya&page=43&limit=25,838,0,1
+1797224137106,791,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4605,240,10,10,http://127.0.0.1:8080/api/krs?q=Made+Kusuma&page=43&limit=25,791,0,1
+1797224138457,255,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4558,239,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Hidayat&page=9&limit=25,254,0,1
+1797224137718,1497,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,2771,217,10,10,http://127.0.0.1:8080/api/reports/krs,1497,0,1
+1797224139449,11,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-7",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,11,0,2
+1797224138384,1226,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4622,241,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Ramadhan&page=52&limit=25,1226,0,1
+1797224138741,1310,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4590,242,10,10,http://127.0.0.1:8080/api/krs?q=Zahra+Hidayat&page=67&limit=25,1309,0,1
+1797224143088,659,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4563,240,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Putri&page=36&limit=25,658,0,2
+1797224142189,1762,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1762,0,2
+1797224143157,1656,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4623,243,10,10,http://127.0.0.1:8080/api/krs?q=Galih+Ramadhan&page=58&limit=25,1656,0,4
+1797224142665,2290,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4602,242,10,10,http://127.0.0.1:8080/api/krs?q=Tegar+Hidayat&page=64&limit=25,2289,0,2
+1797224144623,432,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4608,241,10,10,http://127.0.0.1:8080/api/krs?q=Made+Permata&page=14&limit=25,432,0,1
+1797224144164,1603,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1603,0,1
+1797224145085,830,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4598,242,10,10,http://127.0.0.1:8080/api/krs?q=Dimas+Saputra&page=36&limit=25,830,0,1
+1797224145125,861,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4651,242,10,10,http://127.0.0.1:8080/api/krs?q=Intan+Hidayat&page=35&limit=25,861,0,2
+1797224145665,1742,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4589,240,10,10,http://127.0.0.1:8080/api/krs?q=Hana+Wijaya&page=82&limit=25,1741,0,2
+1797224146819,1364,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1363,0,1
+1797224147439,1456,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4591,242,10,10,http://127.0.0.1:8080/api/krs?q=Tegar+Nugraha&page=85&limit=25,1455,0,3
+1797224150017,31,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-9",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,30,0,1
+1797224150557,1584,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1584,0,2
+1797224150949,2240,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4581,241,10,10,http://127.0.0.1:8080/api/krs?q=Alya+Lestari&page=73&limit=25,2239,0,1
+1797224151062,2471,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4591,242,10,10,http://127.0.0.1:8080/api/krs?q=Bagas+Nugraha&page=94&limit=25,2469,0,1
+1797224151921,1881,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4556,240,10,10,http://127.0.0.1:8080/api/krs?q=Jihan+Putri&page=68&limit=25,1881,0,2
+1797224151300,2705,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4494,240,10,10,http://127.0.0.1:8080/api/krs?q=Jihan+Putri&page=96&limit=25,2704,0,1
+1797224154712,14,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-1",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,14,0,2
+1797224154091,1410,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1409,0,1
+1797224155716,896,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4631,242,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Permata&page=51&limit=25,896,0,2
+1797224154937,1943,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4596,241,10,10,http://127.0.0.1:8080/api/krs?q=Raka+Lestari&page=91&limit=25,1942,0,2
+1797224156959,75,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4608,242,10,10,http://127.0.0.1:8080/api/krs?q=Salsa+Ramadhan&page=4&limit=25,74,0,2
+1797224157341,1363,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4599,240,10,10,http://127.0.0.1:8080/api/krs?q=Jihan+Utami&page=66&limit=25,1363,0,2
+1797224158228,1935,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4610,242,10,10,http://127.0.0.1:8080/api/krs?q=Nadia+Lestari&page=82&limit=25,1935,0,1
+1797224159350,1458,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1458,0,1
+1797224159181,1647,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4648,242,10,10,http://127.0.0.1:8080/api/krs?q=Zahra+Lestari&page=67&limit=25,1647,0,3
+1797224161332,881,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4564,240,10,10,http://127.0.0.1:8080/api/krs?q=Raka+Kusuma&page=39&limit=25,881,0,0
+1797224161516,868,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4562,240,10,10,http://127.0.0.1:8080/api/krs?q=Alya+Kusuma&page=45&limit=25,868,0,1
+1797224161833,1264,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4603,241,10,10,http://127.0.0.1:8080/api/krs?q=Bagas+Wijaya&page=40&limit=25,1263,0,1
+1797224162079,1530,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4605,242,10,10,http://127.0.0.1:8080/api/krs?q=Intan+Lestari&page=56&limit=25,1530,0,3
+1797224163608,16,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-9",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,16,0,3
+1797224162642,1561,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1561,0,3
+1797224162900,1943,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4628,243,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Setiawan&page=88&limit=25,1943,0,1
+1797224164585,1417,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1417,0,0
+1797224166874,1511,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4676,241,10,10,http://127.0.0.1:8080/api/krs?q=Alya+Permata&page=72&limit=25,1511,0,2
+1797224168639,11,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-5",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,11,0,1
+1797224168761,488,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4637,241,10,10,http://127.0.0.1:8080/api/krs?q=Kevin+Kusuma&page=15&limit=25,488,0,2
+1797224170498,880,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4596,241,10,10,http://127.0.0.1:8080/api/krs?q=Vina+Pratama&page=32&limit=25,879,0,1
+1797224169973,1626,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4598,242,10,10,http://127.0.0.1:8080/api/krs?q=Kevin+Lestari&page=53&limit=25,1626,0,1
+1797224169622,2119,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4610,242,10,10,http://127.0.0.1:8080/api/krs?q=Farah+Nugraha&page=84&limit=25,2118,0,1
+1797224170519,1946,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1946,0,2
+1797224171206,1867,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4674,243,10,10,http://127.0.0.1:8080/api/krs?q=Tegar+Ramadhan&page=78&limit=25,1867,0,1
+1797224172053,1684,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1684,0,1
+1797224170963,3121,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4583,242,10,10,http://127.0.0.1:8080/api/krs?q=Kevin+Saputra&page=97&limit=25,3121,0,2
+1797224174166,147,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4602,238,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Putri&page=13&limit=25,146,0,2
+1797224172219,2463,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4567,240,10,10,http://127.0.0.1:8080/api/krs?q=Citra+Utami&page=89&limit=25,2462,0,2
+1797224175772,678,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4540,240,10,10,http://127.0.0.1:8080/api/krs?q=Kevin+Utami&page=34&limit=25,678,0,0
+1797224174369,2349,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4569,240,10,10,http://127.0.0.1:8080/api/krs?q=Laras+Putri&page=98&limit=25,2348,0,1
+1797224177234,9,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-2",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,8,0,1
+1797224178595,395,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4646,242,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Lestari&page=14&limit=25,395,0,1
+1797224177746,1529,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4646,242,10,10,http://127.0.0.1:8080/api/krs?q=Intan+Lestari&page=60&limit=25,1528,0,0
+1797224178938,1540,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1540,0,2
+1797224179634,2054,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4562,242,10,10,http://127.0.0.1:8080/api/krs?q=Laras+Nugraha&page=77&limit=25,2054,0,2
+1797224179675,2143,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4613,241,10,10,http://127.0.0.1:8080/api/krs?q=Hana+Saputra&page=80&limit=25,2142,0,3
+1797224179097,3305,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4597,242,10,10,http://127.0.0.1:8080/api/krs?q=Farah+Lestari&page=90&limit=25,3305,0,1
+1797224181889,866,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4594,241,10,10,http://127.0.0.1:8080/api/krs?q=Vina+Lestari&page=36&limit=25,866,0,2
+1797224181155,1635,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1635,0,4
+1797224182857,235,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4635,242,10,10,http://127.0.0.1:8080/api/krs?q=Vina+Setiawan&page=13&limit=25,234,0,1
+1797224184732,10,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-1",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,9,0,1
+1797224183382,1375,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1375,0,1
+1797224184844,1458,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4588,242,10,10,http://127.0.0.1:8080/api/krs?q=Jihan+Hidayat&page=39&limit=25,1458,0,2
+1797224188343,366,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4603,243,10,10,http://127.0.0.1:8080/api/krs?q=Zahra+Setiawan&page=15&limit=25,365,0,1
+1797224187666,1057,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4644,242,10,10,http://127.0.0.1:8080/api/krs?q=Kevin+Pratama&page=45&limit=25,1056,0,1
+1797224187817,1539,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1538,0,1
+1797224187488,1955,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4610,242,10,10,http://127.0.0.1:8080/api/krs?q=Intan+Permata&page=97&limit=25,1955,0,2
+1797224189131,1066,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4595,240,10,10,http://127.0.0.1:8080/api/krs?q=Galih+Putri&page=57&limit=25,1066,0,1
+1797224188990,1669,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4650,242,10,10,http://127.0.0.1:8080/api/krs?q=Tegar+Permata&page=87&limit=25,1669,0,1
+1797224189623,1530,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1530,0,0
+1797224192411,379,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4608,243,10,10,http://127.0.0.1:8080/api/krs?q=Salsa+Setiawan&page=11&limit=25,379,0,3
+1797224192430,572,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4588,240,10,10,http://127.0.0.1:8080/api/krs?q=Tegar+Putri&page=18&limit=25,571,0,2
+1797224191214,1963,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4566,241,10,10,http://127.0.0.1:8080/api/krs?q=Alya+Lestari&page=77&limit=25,1963,0,1
+1797224194481,906,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4660,242,10,10,http://127.0.0.1:8080/api/krs?q=Bagas+Permata&page=33&limit=25,906,0,1
+1797224194268,1527,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4575,240,10,10,http://127.0.0.1:8080/api/krs?q=Farah+Utami&page=44&limit=25,1526,0,1
+1797224196046,8,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-10",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,8,0,1
+1797224195136,985,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4643,242,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Permata&page=47&limit=25,984,0,1
+1797224195956,1372,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,2854,217,10,10,http://127.0.0.1:8080/api/reports/krs,1372,0,1
+1797224196085,1497,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4644,242,10,10,http://127.0.0.1:8080/api/krs?q=Dimas+Hidayat&page=71&limit=25,1497,0,2
+1797224198212,108,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4586,239,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Pratama&page=5&limit=25,108,0,2
+1797224198867,12,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-7",text,true,,300,362,10,10,http://127.0.0.1:8080/api/krs/submit,12,0,2
+1797224199367,285,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4608,239,10,10,http://127.0.0.1:8080/api/krs?q=Salsa+Putri&page=9&limit=25,285,0,1
+1797224199191,1415,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,2855,217,10,10,http://127.0.0.1:8080/api/reports/krs,1415,0,3
+1797224201757,496,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,4560,240,10,10,http://127.0.0.1:8080/api/krs?q=Tegar+Utami&page=25&limit=25,496,0,1
+1797224203335,465,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-4",text,true,,4653,243,10,10,http://127.0.0.1:8080/api/krs?q=Wahyu+Setiawan&page=34&limit=25,464,0,2
+1797224202760,1489,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,2855,217,10,10,http://127.0.0.1:8080/api/reports/krs,1489,0,2
+1797224203466,1599,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,2855,217,10,10,http://127.0.0.1:8080/api/reports/krs,1599,0,0
+1797224203538,1705,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4606,242,10,10,http://127.0.0.1:8080/api/krs?q=Galih+Saputra&page=51&limit=25,1705,0,1
+1797224204072,1218,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4523,240,10,10,http://127.0.0.1:8080/api/krs?q=Vina+Wijaya&page=41&limit=25,1218,0,3
+1797224205162,345,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4611,240,10,10,http://127.0.0.1:8080/api/krs?q=Eka+Pratama&page=15&limit=25,344,0,1
+1797224203923,2062,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,4594,242,10,10,http://127.0.0.1:8080/api/krs?q=Laras+Hidayat&page=74&limit=25,2061,0,2
+1797224204934,2095,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4598,242,10,10,http://127.0.0.1:8080/api/krs?q=Galih+Permata&page=75&limit=25,2095,0,1
+1797224207406,2136,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-1",text,true,,4550,240,10,10,http://127.0.0.1:8080/api/krs?q=Nadia+Utami&page=70&limit=25,2136,0,2
+1797224209233,1410,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-5",text,true,,2855,217,9,9,http://127.0.0.1:8080/api/reports/krs,1410,0,1
+1797224209527,1898,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-2",text,true,,4646,243,8,8,http://127.0.0.1:8080/api/krs?q=Zahra+Ramadhan&page=70&limit=25,1898,0,1
+1797224211424,10,Submit KRS (10%),201,Created,"User workload: login, search, report, submit 1-4",text,true,,300,362,7,7,http://127.0.0.1:8080/api/krs/submit,10,0,2
+1797224211266,520,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-8",text,true,,4608,242,6,6,http://127.0.0.1:8080/api/krs?q=Made+Ramadhan&page=23&limit=25,520,0,4
+1797224210658,1665,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-10",text,true,,4618,243,5,5,http://127.0.0.1:8080/api/krs?q=Laras+Ramadhan&page=70&limit=25,1665,0,3
+1797224213431,86,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-6",text,true,,4616,240,4,4,http://127.0.0.1:8080/api/krs?q=Hana+Lestari&page=3&limit=25,85,0,1
+1797224211505,2053,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-9",text,true,,4619,242,3,3,http://127.0.0.1:8080/api/krs?q=Jihan+Pratama&page=75&limit=25,2053,0,1
+1797224211368,2354,KRS paginated search (70%),200,OK,"User workload: login, search, report, submit 1-3",text,true,,4597,242,2,2,http://127.0.0.1:8080/api/krs?q=Citra+Saputra&page=92&limit=25,2353,0,1
+1797224212470,1547,KRS aggregate report (20%),200,OK,"User workload: login, search, report, submit 1-7",text,true,,2855,217,1,1,http://127.0.0.1:8080/api/reports/krs,1547,0,3

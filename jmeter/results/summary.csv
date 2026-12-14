@@ -1,0 +1,4 @@
+profile,threads,duration_s,samples,throughput_req_s,avg_ms,median_ms,p95_ms,p99_ms,error_rate_pct,system_cpu_avg_pct,system_cpu_max_pct,min_available_ram_mb,mysql_cpu_avg_pct,mysql_rss_max_mb
+monitored-load-10,10,112.1,141,1.26,1214,1410,2354,3121,0.0,30.3,63.6,1751,137.3,270
+monitored-stress-25,25,116.2,320,2.75,1730,1734,3944,4860,0.0,63.0,100.0,1501,368.8,280
+monitored-stress-50,50,124.6,410,3.29,5232,5150,10015,10019,28.78,77.6,100.0,1650,502.4,304

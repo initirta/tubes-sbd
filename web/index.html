@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIAKAD — Tugas Besar SBD</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="eyebrow">TUGAS BESAR SISTEM BASIS DATA</span><h1>SIAKAD</h1></div>
+    <div class="identity"><span id="identity" hidden></span><button id="logout" hidden>Keluar</button></div>
+  </header>
+  <main>
+    <section id="login-card" class="card login-card">
+      <h2>Masuk ke SIAKAD</h2>
+      <p>Gunakan akun demo yang disiapkan untuk database pengembangan.</p>
+      <form id="login-form" class="stack">
+        <label>Username <input name="username" autocomplete="username" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit">Masuk</button>
+      </form>
+    </section>
+
+    <section id="workspace" hidden>
+      <nav class="tabs" aria-label="Menu aplikasi">
+        <button data-tab="krs-panel" class="active">KRS</button>
+        <button data-tab="mahasiswa-panel" class="staff-only">Mahasiswa</button>
+        <button data-tab="course-panel" class="staff-only">Mata kuliah</button>
+        <button data-tab="report-panel" class="staff-only">Laporan</button>
+      </nav>
+      <p id="notice" class="notice" aria-live="polite"></p>
+
+      <section id="krs-panel" class="panel card">
+        <div class="section-heading"><div><h2>Data KRS</h2><p>Pencarian dipaginasi; maksimal 100 baris per permintaan.</p></div></div>
+        <form id="krs-search" class="filter-row">
+          <input name="q" placeholder="NIM, nama, atau kode mata kuliah">
+          <input name="tahun_ajaran" placeholder="Tahun ajaran, mis. 2024/2025">
+          <select name="status"><option value="">Semua status</option><option>LULUS</option><option>TIDAK LULUS</option><option>MENUNGGU</option></select>
+          <button type="submit">Cari</button>
+        </form>
+        <div class="table-wrap"><table><thead><tr><th>ID</th><th>NIM</th><th>Mahasiswa</th><th>Kode MK</th><th>Mata kuliah</th><th>Tahun ajaran</th><th>Nilai</th><th>Status</th></tr></thead><tbody id="krs-rows"></tbody></table></div>
+        <div class="pager"><button data-page="krs" data-step="-1">Sebelumnya</button><span id="krs-page">Halaman 1</span><button data-page="krs" data-step="1">Berikutnya</button></div>
+        <form id="submit-krs" class="subcard">
+          <h3>Ajukan KRS</h3><p>Pengajuan dan detail mata kuliah disimpan sebagai satu transaksi.</p>
+          <div class="form-grid"><label class="staff-input">NIM mahasiswa<input name="nim" maxlength="15"></label><label>Tahun ajaran<input name="tahun_ajaran" placeholder="2026/2027" required></label><label>Semester<select name="semester"><option value="1">1</option><option value="2">2</option></select></label><label class="wide">Kode mata kuliah, pisahkan dengan koma<input name="kode_mk" placeholder="MK000001, MK000002" required></label></div>
+          <button type="submit">Kirim pengajuan</button>
+        </form>
+      </section>
+
+      <section id="mahasiswa-panel" class="panel card" hidden>
+        <div class="section-heading"><div><h2>Mahasiswa</h2><p>CRUD tabel master mahasiswa.</p></div></div>
+        <form id="student-search" class="filter-row"><input name="q" placeholder="Cari NIM, nama, atau kota"><button type="submit">Cari</button></form>
+        <div class="table-wrap"><table><thead><tr><th>NIM</th><th>Nama</th><th>Kota</th><th>Angkatan</th><th>Email</th><th>Aksi</th></tr></thead><tbody id="student-rows"></tbody></table></div>
+        <div class="pager"><button data-page="students" data-step="-1">Sebelumnya</button><span id="student-page">Halaman 1</span><button data-page="students" data-step="1">Berikutnya</button></div>
+        <form id="student-create" class="subcard"><h3>Tambah mahasiswa</h3><div class="form-grid"><label>NIM<input name="nim" required maxlength="15"></label><label>Nama<input name="nama" required></label><label>Kota asal<input name="kota_asal" required></label><label>Tanggal lahir<input name="tanggal_lahir" type="date" required></label><label>Angkatan<input name="angkatan" type="number" min="2000" max="2100" required></label><label>Email<input name="email" type="email" required></label></div><button type="submit">Simpan</button></form>
+      </section>
+
+      <section id="course-panel" class="panel card" hidden>
+        <div class="section-heading"><div><h2>Mata kuliah</h2><p>CRUD tabel master mata kuliah.</p></div></div>
+        <form id="course-search" class="filter-row"><input name="q" placeholder="Cari kode atau nama mata kuliah"><button type="submit">Cari</button></form>
+        <div class="table-wrap"><table><thead><tr><th>Kode</th><th>Nama</th><th>SKS</th><th>Semester rekomendasi</th><th>Aksi</th></tr></thead><tbody id="course-rows"></tbody></table></div>
+        <div class="pager"><button data-page="courses" data-step="-1">Sebelumnya</button><span id="course-page">Halaman 1</span><button data-page="courses" data-step="1">Berikutnya</button></div>
+        <form id="course-create" class="subcard"><h3>Tambah mata kuliah</h3><div class="form-grid"><label>Kode<input name="kode_mk" required maxlength="10"></label><label>Nama<input name="nama_mk" required></label><label>SKS<input name="sks" type="number" min="1" max="6" required></label><label>Semester<input name="semester" type="number" min="1" max="14" required></label></div><button type="submit">Simpan</button></form>
+      </section>
+
+      <section id="report-panel" class="panel card" hidden><div class="section-heading"><div><h2>Ringkasan KRS</h2><p>Agregasi jumlah dan rata-rata nilai per tahun ajaran/status.</p></div><button id="load-report">Muat laporan</button></div><div id="report-cards" class="report-grid"></div></section>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

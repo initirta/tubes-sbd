@@ -1,0 +1,69 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: siakad-mysql
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --default-authentication-plugin=mysql_native_password
+      - --server-id=1
+      - --log-bin=mysql-bin
+      - --binlog-format=ROW
+      - --max-allowed-packet=512M
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root_siakad_dev}
+      MYSQL_DATABASE: siakad
+      TZ: Asia/Jakarta
+    ports:
+      # Dipetakan ke 3308 di host agar tidak bentrok dengan MySQL Laragon (3306)
+      - "${MYSQL_HOST_PORT:-3308}:3306"
+    volumes:
+      - siakad_mysql_data:/var/lib/mysql
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./docker/02-docker-users.sql:/docker-entrypoint-initdb.d/02-docker-users.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: siakad-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SIAKAD_ADDR: "0.0.0.0:8080"
+      SIAKAD_DSN: "siakad_app:siakad_app_docker@tcp(db:3306)/siakad?parseTime=true&charset=utf8mb4&loc=Local"
+      SIAKAD_ENCRYPTION_KEY: "${SIAKAD_ENCRYPTION_KEY:-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=}"
+      SIAKAD_DB_MAX_OPEN: "${SIAKAD_DB_MAX_OPEN:-20}"
+      SIAKAD_DB_MAX_IDLE: "${SIAKAD_DB_MAX_IDLE:-10}"
+      TZ: Asia/Jakarta
+    ports:
+      - "${APP_HOST_PORT:-8080}:8080"
+
+  # Jalankan sekali untuk mengisi 1.040.000 baris data:
+  #   docker compose --profile seed run --rm seed
+  seed:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: siakad-seed
+    profiles: ["seed"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SIAKAD_SEED_DSN: "siakad_data:siakad_data_docker@tcp(db:3306)/siakad?parseTime=true&charset=utf8mb4&loc=Local"
+      SIAKAD_ENCRYPTION_KEY: "${SIAKAD_ENCRYPTION_KEY:-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=}"
+      SIAKAD_DEMO_PASSWORD: "${SIAKAD_DEMO_PASSWORD:-demo123456}"
+      TZ: Asia/Jakarta
+    command: ["/app/siakad-generate"]
+
+volumes:
+  siakad_mysql_data:

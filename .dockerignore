@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+jmeter/
+tahap 5/
+scripts/
+*.pptx
+*.pdf
+*.jtl
+*.log

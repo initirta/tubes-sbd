@@ -43,13 +43,15 @@ GRANT INSERT ON siakad.audit_log TO 'siakad_app_runtime';
 
 GRANT SELECT, INSERT ON siakad.* TO 'siakad_seed';
 
+-- Ganti placeholder password sebelum menjalankan di MySQL lokal.
+-- Jangan pernah menyimpan password asli di repositori Git.
 CREATE USER IF NOT EXISTS 'siakad_app'@'127.0.0.1'
-  IDENTIFIED BY 'app177013';
+  IDENTIFIED BY '<GANTI_PASSWORD_APP>';
 GRANT 'siakad_app_runtime' TO 'siakad_app'@'127.0.0.1';
 SET DEFAULT ROLE 'siakad_app_runtime' TO 'siakad_app'@'127.0.0.1';
 
 CREATE USER IF NOT EXISTS 'siakad_data'@'127.0.0.1'
-  IDENTIFIED BY 'data177013';
+  IDENTIFIED BY '<GANTI_PASSWORD_SEED>';
 GRANT 'siakad_seed' TO 'siakad_data'@'127.0.0.1';
 SET DEFAULT ROLE 'siakad_seed' TO 'siakad_data'@'127.0.0.1';
 

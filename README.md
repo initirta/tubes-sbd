@@ -27,25 +27,64 @@ Proyek sistem informasi akademik (SIAKAD) berbasis **MySQL 8.x (InnoDB)**, backe
 
 ---
 
-## Cara 1 — Menjalankan dengan Docker Compose (Disarankan)
+## Menjalankan dengan Docker Compose
 
-Pastikan **Docker Desktop** (atau Docker Engine + Compose) sudah berjalan. Dari direktori proyek:
+### Persiapan
 
-```bash
-# 1. Build dan jalankan MySQL 8.0 (port host 3308) + aplikasi (port 8080)
+- Windows: pasang Docker Desktop dengan backend WSL 2 dan gunakan Linux containers.
+- Linux: pasang Docker Engine dan plugin Docker Compose.
+- macOS: pasang Docker Desktop sesuai arsitektur Mac (Apple silicon atau Intel).
+- Jalankan Docker terlebih dahulu. Git diperlukan jika proyek belum diunduh.
+
+### 1. Buka terminal dan masuk ke folder proyek
+
+Jika belum mengunduh proyek, jalankan perintah berikut di PowerShell pada Windows, Terminal pada macOS, atau terminal pada Linux.
+
+```sh
+git clone https://github.com/initirta/tubes-sbd.git
+cd tubes-sbd
+```
+
+Jika folder sudah ada, buka terminal di folder yang berisi `docker-compose.yml`. Periksa bahwa Docker dan Compose tersedia.
+
+```sh
+docker --version
+docker compose version
+docker info
+```
+
+### 2. Jalankan aplikasi dan MySQL
+
+Perintah berikut sama untuk Windows, Linux, dan macOS.
+
+```sh
 docker compose up -d --build
+docker compose ps
+```
 
-# 2. (Sekali saja) Isi 1.040.000 baris data + akun demo
+Buka http://127.0.0.1:8080 di browser. MySQL Docker menggunakan port host 3308 secara bawaan. Jika port sudah dipakai, sesuaikan `APP_HOST_PORT` atau `MYSQL_HOST_PORT` melalui konfigurasi Compose lokal.
+
+### 3. Isi data sintetis
+
+Untuk database Docker yang masih kosong, jalankan generator sekali saja.
+
+```sh
 docker compose --profile seed run --rm seed
 ```
 
-Buka `http://127.0.0.1:8080` di browser. Untuk menghentikan container (data tetap tersimpan di volume):
+Generator menolak berjalan jika tabel proyek sudah berisi data. Proses dapat memerlukan beberapa menit. Jangan menghapus volume untuk mengulang tanpa terlebih dahulu mencadangkan data yang diperlukan.
 
-```bash
+### 4. Periksa dan hentikan
+
+```sh
+docker compose logs --tail 100 app
+docker compose logs --tail 100 db
 docker compose down
 ```
 
----
+`docker compose down` menghentikan container dan mempertahankan volume database. Untuk menjalankan kembali, gunakan `docker compose up -d`. Jika kode berubah, gunakan `docker compose up -d --build`.
+
+Jika aplikasi tidak terbuka, periksa `docker compose ps` dan log layanan. Jika build gagal saat mengunduh image, periksa koneksi internet dan coba lagi.
 
 ## Cara 2 — Menjalankan secara lokal (tanpa Docker)
 

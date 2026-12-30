@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	_ "github.com/go-sql-driver/mysql"
+	"github.com/go-sql-driver/mysql"
 	"golang.org/x/crypto/bcrypt"
 	"siakad-tb/internal/cryptoutil"
 )
@@ -415,6 +415,17 @@ func (s *server) submitKRS(w http.ResponseWriter, r *http.Request) {
 	defer tx.Rollback()
 	result, err := tx.ExecContext(r.Context(), `INSERT INTO pengajuan_krs (nim,tahun_ajaran,semester,status_pengajuan) VALUES (?,?,?,'DIAJUKAN')`, in.NIM, in.TahunAjaran, in.Semester)
 	if err != nil {
+		var dbErr *mysql.MySQLError
+		if errors.As(err, &dbErr) {
+			switch dbErr.Number {
+			case 1452:
+				writeError(w, http.StatusBadRequest, "NIM mahasiswa tidak ditemukan pada database aplikasi")
+				return
+			case 1062:
+				writeError(w, http.StatusConflict, "mahasiswa sudah memiliki pengajuan KRS pada tahun ajaran dan semester tersebut")
+				return
+			}
+		}
 		writeDBError(w, err)
 		return
 	}
@@ -432,6 +443,11 @@ func (s *server) submitKRS(w http.ResponseWriter, r *http.Request) {
 		seen[kode] = true
 		if _, err := tx.ExecContext(r.Context(), `INSERT INTO krs (id_pengajuan,nim,kode_mk,tahun_ajaran,status_kelulusan)
 			VALUES (?,?,?,?, 'MENUNGGU')`, id, in.NIM, kode, in.TahunAjaran); err != nil {
+			var dbErr *mysql.MySQLError
+			if errors.As(err, &dbErr) && dbErr.Number == 1452 && strings.Contains(dbErr.Message, "fk_krs_mata_kuliah") {
+				writeError(w, http.StatusBadRequest, "kode mata kuliah tidak ditemukan pada database aplikasi")
+				return
+			}
 			writeDBError(w, err)
 			return
 		}

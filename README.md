@@ -23,7 +23,6 @@ Proyek sistem informasi akademik (SIAKAD) berbasis **MySQL 8.x (InnoDB)**, backe
 - `scripts/backup.ps1` — skrip otomatisasi full backup / binlog + rotasi (Task Scheduler).
 - `jmeter/` — rencana uji `.jmx`, `data.csv`, dan hasil dashboard HTML.
 - `docs/` — ERD, arsitektur, matriks hak akses, catatan data, dan hasil uji Tahap 4.
-- `.env.example` — contoh konfigurasi lokal tanpa kredensial nyata.
 
 ---
 
@@ -89,7 +88,17 @@ Jika aplikasi tidak terbuka, periksa `docker compose ps` dan log layanan. Jika b
 ## Cara 2 — Menjalankan secara lokal (tanpa Docker)
 
 1. Pastikan MySQL 8.x berjalan, impor `db/schema.sql` dan `db/security_roles.sql` (ganti placeholder password terlebih dahulu).
-2. Salin `.env.example` menjadi `.env` dan isi nilai kredensial lokal.
+2. Buat file `.env` di root proyek dan isi nilai kredensial lokal (contoh format di bawah, ganti placeholder dengan kredensial MySQL lokal Anda):
+
+```env
+SIAKAD_ADDR=127.0.0.1:8080
+SIAKAD_DSN=siakad_app:<PASSWORD_APP>@tcp(127.0.0.1:3306)/siakad?parseTime=true&charset=utf8mb4&loc=Local
+SIAKAD_SEED_DSN=siakad_data:<PASSWORD_SEED>@tcp(127.0.0.1:3306)/siakad?parseTime=true&charset=utf8mb4&loc=Local
+SIAKAD_ENCRYPTION_KEY=<BASE64_KEY_32_BYTE>
+SIAKAD_DEMO_PASSWORD=<PASSWORD_AKUN_DEMO>
+SIAKAD_DB_MAX_OPEN=20
+SIAKAD_DB_MAX_IDLE=10
+```
 3. Jalankan backend Go:
 
 **Windows (PowerShell):**
